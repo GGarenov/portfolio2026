@@ -3,13 +3,7 @@ import "./About.css";
 import { FaDownload, FaLocationDot } from "react-icons/fa6";
 import georgiPhoto from "../../assets/images/georgi-photo.jpg";
 import resumePdf from "../../assets/GGarenov_resume.pdf";
-
-function scrollToSection(id) {
-  const el = document.getElementById(id);
-  if (el) {
-    el.scrollIntoView({ behavior: "smooth" });
-  }
-}
+import { smoothScrollToId } from "../../utils/smoothScroll";
 
 export default function About() {
   return (
@@ -35,7 +29,7 @@ export default function About() {
               <button
                 className="btn-primary"
                 type="button"
-                onClick={() => scrollToSection("projects")}
+                onClick={() => smoothScrollToId("projects")}
               >
                 View Projects
               </button>

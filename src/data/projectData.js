@@ -50,7 +50,7 @@ export const projectData = [
       "Stock check when the payment is captured",
     ],
     tech: ["React", "Redux Toolkit", "Tailwind CSS", "Node.js", "Express", "MongoDB"],
-    image: "/assets/images/project1.png",
+    image: "/assets/images/project-sunglasses.jpg",
     liveDemo: "https://sunglasses-ecommerce-app.vercel.app/",
     github: "https://github.com/GGarenov/ecommerce-app",
   },
@@ -59,7 +59,7 @@ export const projectData = [
     description:
       "A MERN marketplace for properties to rent or buy: search with filters, Google sign-in, and listings with photo uploads that only their owner can edit.",
     tech: ["React", "Redux Toolkit", "Tailwind CSS", "Node.js", "Express", "MongoDB", "Firebase"],
-    image: "/assets/images/project2.png",
+    image: "/assets/images/project-real-estate.jpg",
     liveDemo: "https://real-estate-app-mern-qxrr.onrender.com/",
     github: "https://github.com/GGarenov/real-estate-app",
   },

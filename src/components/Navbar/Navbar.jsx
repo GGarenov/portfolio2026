@@ -1,5 +1,15 @@
 import React, { useEffect, useId, useState } from 'react';
 import './Navbar.css';
+import { handleAnchorClick } from '../../utils/smoothScroll';
+
+const NAV_LINKS = [
+  { id: 'about', label: 'About' },
+  { id: 'experience', label: 'Experience' },
+  { id: 'automation', label: 'AI & Automation' },
+  { id: 'projects', label: 'Projects' },
+  { id: 'skills', label: 'Skills' },
+  { id: 'contact', label: 'Contact' },
+];
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -37,24 +47,16 @@ export default function Navbar() {
           className={`nav-links ${isOpen ? 'is-open' : ''}`}
           onClick={closeMenu}
         >
-          <a href="#about" className="nav-link">
-            About
-          </a>
-          <a href="#experience" className="nav-link">
-            Experience
-          </a>
-          <a href="#automation" className="nav-link">
-            AI &amp; Automation
-          </a>
-          <a href="#projects" className="nav-link">
-            Projects
-          </a>
-          <a href="#skills" className="nav-link">
-            Skills
-          </a>
-          <a href="#contact" className="nav-link">
-            Contact
-          </a>
+          {NAV_LINKS.map(({ id, label }) => (
+            <a
+              key={id}
+              href={`#${id}`}
+              className="nav-link"
+              onClick={handleAnchorClick}
+            >
+              {label}
+            </a>
+          ))}
         </div>
       </nav>
     </header>
