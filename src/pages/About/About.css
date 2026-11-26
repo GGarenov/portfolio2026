@@ -66,3 +66,25 @@
     justify-content: center;
   }
 }
+.hero-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+  color: var(--secondary-foreground);
+  font-size: 0.95rem;
+}
+
+.hero-location svg {
+  color: var(--primary);
+}
+
+.btn-icon {
+  margin-right: 0.5rem;
+}
+
+@media (max-width: 900px) {
+  .hero-location {
+    justify-content: center;
+  }
+}

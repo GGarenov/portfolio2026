@@ -20,7 +20,7 @@
 
 .contact-links {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
   gap: 1.5rem;
   align-items: stretch;
 }
@@ -36,6 +36,7 @@
   text-align: center;
   gap: 0.5rem;
   min-height: 12rem;
+  overflow-wrap: anywhere;
   transition: transform 150ms ease, box-shadow 150ms ease;
 }
 

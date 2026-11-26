@@ -1,7 +1,9 @@
 import React from "react";
 import "./Contact.css";
-import { FaDownload, FaGithub, FaLinkedin } from "react-icons/fa6";
+import { FaDownload, FaEnvelope, FaGithub, FaLinkedin } from "react-icons/fa6";
 import resumePdf from "../../assets/GGarenov_resume.pdf";
+
+const EMAIL = "g_garenov@outlook.com";
 
 export default function Contact() {
   return (
@@ -9,24 +11,32 @@ export default function Contact() {
       <div className="container">
         <header className="contact-header">
           <p className="text-label">Contact</p>
-          <h2 className="contact-title">Let&apos;s meet and talk</h2>
+          <h2 className="contact-title">Let&apos;s talk</h2>
           <p className="contact-subtitle">
-            Interested in collaborating or have a job in mind? Reach out and
-            let&apos;s talk about how I can help.
+            The fastest way to reach me is email.
           </p>
         </header>
 
         <div className="contact-content">
           <div className="contact-links">
             <a
+              href={`mailto:${EMAIL}`}
+              className="contact-link-card card border-shadow"
+            >
+              <FaEnvelope className="contact-link-icon" aria-hidden="true" />
+              <span className="contact-link-title">Email</span>
+              <span className="contact-link-subtitle">{EMAIL}</span>
+            </a>
+
+            <a
               href={resumePdf}
-              download="GGarenov_resume.pdf"
+              download="Georgi_Garenov_CV.pdf"
               className="contact-link-card card border-shadow"
             >
               <FaDownload className="contact-link-icon" aria-hidden="true" />
-              <span className="contact-link-title">Download resume</span>
+              <span className="contact-link-title">Download CV</span>
               <span className="contact-link-subtitle">
-                Grab a PDF copy of my latest CV.
+                A PDF copy of my latest CV.
               </span>
             </a>
 
@@ -39,21 +49,19 @@ export default function Contact() {
               <FaGithub className="contact-link-icon" aria-hidden="true" />
               <span className="contact-link-title">GitHub</span>
               <span className="contact-link-subtitle">
-                You can check part of my visible projects and activity.
+                Code for the projects above.
               </span>
             </a>
 
             <a
-              href="https://bg.linkedin.com/in/ggarenov"
+              href="https://www.linkedin.com/in/ggarenov"
               target="_blank"
               rel="noreferrer"
               className="contact-link-card card border-shadow"
             >
               <FaLinkedin className="contact-link-icon" aria-hidden="true" />
               <span className="contact-link-title">LinkedIn</span>
-              <span className="contact-link-subtitle">
-                We can connect and share some toughts on Linkedin as well.
-              </span>
+              <span className="contact-link-subtitle">Let&apos;s connect.</span>
             </a>
           </div>
         </div>

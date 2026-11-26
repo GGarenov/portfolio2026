@@ -10,8 +10,7 @@ export default function Skills() {
             <p className="text-label">Tech stack</p>
             <h2 className="skills-title">Technologies I Work With</h2>
             <p className="skills-subtitle">
-              A mix of core web technologies, modern frameworks, backend tools, and
-              platforms I use to build full-stack applications.
+              What I use day to day at work and in my own projects.
             </p>
           </header>
 

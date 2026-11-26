@@ -1,6 +1,8 @@
 import React from 'react';
 import About from './pages/About/About';
-import Services from './pages/Services/Services';
+import Experience from './pages/Experience/Experience';
+import Automation from './pages/Automation/Automation';
+import HowIWork from './pages/HowIWork/HowIWork';
 import Projects from './pages/Projects/Projects';
 import Skills from './pages/Skills/Skills';
 import Contact from './pages/Contact/Contact';
@@ -12,7 +14,9 @@ export default function App() {
     <>
       <Navbar />
       <About />
-      <Services />
+      <Experience />
+      <Automation />
+      <HowIWork />
       <Projects />
       <Skills />
       <Contact />

@@ -1,27 +1,27 @@
-.services {
+.how {
   display: block;
 }
 
-.services-header {
+.how-header {
   margin-bottom: 2.5rem;
 }
 
-.services-title {
+.how-title {
   margin-top: 0.5rem;
 }
 
-.services-grid {
+.how-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.5rem;
 }
 
-.service-card {
+.how-card {
   padding: 1.75rem;
   border-radius: var(--radius);
 }
 
-.service-icon-wrapper {
+.how-icon-wrapper {
   width: 2.5rem;
   height: 2.5rem;
   border-radius: 0.75rem;
@@ -32,16 +32,16 @@
   margin-bottom: 1.25rem;
 }
 
-.service-icon {
+.how-icon {
   color: var(--primary);
   font-size: 1.25rem;
 }
 
-.service-title {
+.how-title-card {
   margin: 0 0 0.5rem;
 }
 
-.service-description {
+.how-description {
   margin: 0;
   color: var(--muted);
   font-size: 0.95rem;
@@ -49,13 +49,29 @@
 }
 
 @media (max-width: 900px) {
-  .services-grid {
+  .how-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 640px) {
-  .services-grid {
+  .how-grid {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+.how-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.how-evidence {
+  margin-top: auto;
+  padding-top: 1rem;
+  font-size: 0.85rem;
+  color: var(--secondary-foreground);
+}
+
+.how-evidence span {
+  color: var(--primary);
+  font-weight: 600;
 }

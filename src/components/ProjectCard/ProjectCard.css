@@ -128,3 +128,16 @@
         flex-basis: auto;
     }
 }
+.project-card-highlights {
+    margin: 0 0 1.25rem;
+    padding-left: 1.1rem;
+    display: grid;
+    gap: 0.35rem;
+    color: var(--secondary-foreground);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.project-card-highlights li::marker {
+    color: var(--primary);
+}

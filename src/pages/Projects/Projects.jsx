@@ -9,12 +9,10 @@ export default function Projects() {
       <div className="container">
         <header className="projects-header">
           <p className="text-label">Projects</p>
-          <h2 className="projects-title">Part of my work</h2>
+          <h2 className="projects-title">Selected projects</h2>
           <p className="projects-subtitle">
-            Part of my projects collection of full-stack and front-end projects
-            showcasing my experience with MERN stack. There are a lot of more
-            side projects that I'm building, so you can check my github profile
-            or ask me on private.
+            Side projects where I practise what my day job doesn&apos;t cover
+            yet: testing, strict TypeScript, performance and monitoring.
           </p>
         </header>
 
@@ -24,6 +22,7 @@ export default function Projects() {
               key={project.title}
               title={project.title}
               description={project.description}
+              highlights={project.highlights}
               tech={project.tech}
               image={project.image}
               liveDemo={project.liveDemo}

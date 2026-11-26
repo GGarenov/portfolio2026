@@ -40,8 +40,11 @@ export default function Navbar() {
           <a href="#about" className="nav-link">
             About
           </a>
-          <a href="#services" className="nav-link">
-            Services
+          <a href="#experience" className="nav-link">
+            Experience
+          </a>
+          <a href="#automation" className="nav-link">
+            AI &amp; Automation
           </a>
           <a href="#projects" className="nav-link">
             Projects

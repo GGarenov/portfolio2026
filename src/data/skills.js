@@ -1,77 +1,91 @@
-import { IoLogoJavascript, IoLogoVercel } from "react-icons/io5";
-import { TiHtml5 } from "react-icons/ti";
-import { FaCss, FaGit, FaGithub, FaNodeJs, FaReact } from "react-icons/fa6";
-import { FaLess, FaPiggyBank } from "react-icons/fa";
+import { IoLogoJavascript } from "react-icons/io5";
+import { FaCss, FaGit, FaHtml5, FaMasksTheater, FaNodeJs, FaReact } from "react-icons/fa6";
 import { RiTailwindCssFill } from "react-icons/ri";
-import { SiAxios, SiExpress, SiFirebase, SiFramer, SiGithubcopilot, SiGoogleauthenticator, SiJsonwebtokens, SiMongodb, SiRedux, SiRender } from "react-icons/si";
-import { TbApi, TbBrandVite } from "react-icons/tb";
-import { SiRadixui } from "react-icons/si";
-import { SiNestjs } from "react-icons/si";
-import { BsClaude, BsCursor, BsOpenai, BsTypescript } from "react-icons/bs";
-import { FiFigma } from "react-icons/fi";
-import { VscDebugConsole } from "react-icons/vsc";
-
+import {
+  SiAstro,
+  SiBitbucket,
+  SiEslint,
+  SiExpress,
+  SiFigma,
+  SiGithubactions,
+  SiJira,
+  SiLess,
+  SiMongodb,
+  SiNestjs,
+  SiNextdotjs,
+  SiPostgresql,
+  SiPrettier,
+  SiReactquery,
+  SiRedux,
+  SiTestinglibrary,
+  SiTypescript,
+  SiVitest,
+} from "react-icons/si";
+import { TbApi, TbBox, TbBrandVite, TbPlugConnected } from "react-icons/tb";
+import { MdAccessibilityNew } from "react-icons/md";
+import { BsClaude } from "react-icons/bs";
 
 export const skillsData = [
   {
-      category: "Frontend Development",
-      items: [
-          {name: "React", icon: FaReact},
-          {name: "JavaScript", icon: IoLogoJavascript},
-          {name: "TypeScript", icon: BsTypescript},
-          {name: "HTML", icon: TiHtml5},
-          {name: "CSS", icon: FaCss},
-          {name: "Tailwind CSS", icon: RiTailwindCssFill},
-          {name: "Figma", icon: FiFigma},
-      ],
-  },
-  {
-      category: "React & State Management",
-      items: [
-          {name: "Redux", icon: SiRedux},
-          {name: "Zustand", icon: FaPiggyBank},
-          {name: "Axios", icon: SiAxios},
-          {name: "Vite", icon: TbBrandVite},
-          {name: "Radix UI", icon: SiRadixui},
-          {name: "LESS", icon: FaLess},
-
-      ],
-  },
-  {
-      category: "Backend & APIs",
-      items: [
-          {name: "Node.js", icon: FaNodeJs},
-          {name: "Express.js", icon: SiExpress},
-          {name: "NestJS", icon: SiNestjs},
-          { name: "MongoDB", icon: SiMongodb },
-          
-      ],
-  },
-  {
-      category: "Authentication & Integrations",
-      items: [
-        { name: "JWT Authentication", icon: SiJsonwebtokens },
-        { name: "Firebase Auth", icon: SiFirebase },
-        { name: "Google OAuth", icon: SiGoogleauthenticator },
-        { name: "REST API Integration", icon: TbApi },
-      ]
-  },
-  {
-      category: "Tools & Deployment",
-      items: [
-        { name: "Git", icon: FaGit },
-        { name: "GitHub", icon: FaGithub },
-        { name: "Vercel", icon: IoLogoVercel },
-        { name: "Render", icon: SiRender },
-      ],
-  },
-
-  {
-    category: "Development Workflow",
+    category: "Core",
     items: [
-      { name: "AI-assisted development (Claude AI)", icon: SiGithubcopilot },
-      { name: "Rapid prototyping", icon: FiFigma },
-      { name: "Debugging & optimization", icon: VscDebugConsole  }
-    ]
-  }
+      { name: "HTML", icon: FaHtml5 },
+      { name: "CSS", icon: FaCss },
+      { name: "LESS", icon: SiLess },
+      { name: "Tailwind CSS", icon: RiTailwindCssFill },
+      { name: "JavaScript", icon: IoLogoJavascript },
+      { name: "TypeScript", icon: SiTypescript },
+      { name: "React", icon: FaReact },
+    ],
+  },
+  {
+    category: "State and data",
+    items: [
+      { name: "TanStack Query", icon: SiReactquery },
+      { name: "Zustand", icon: TbBox },
+      { name: "Redux Toolkit", icon: SiRedux },
+      { name: "REST APIs", icon: TbApi },
+    ],
+  },
+  {
+    category: "Testing and quality",
+    items: [
+      { name: "Vitest (Jest API)", icon: SiVitest },
+      { name: "React Testing Library", icon: SiTestinglibrary },
+      { name: "Playwright", icon: FaMasksTheater },
+      { name: "axe (accessibility)", icon: MdAccessibilityNew },
+      { name: "ESLint", icon: SiEslint },
+      { name: "Prettier", icon: SiPrettier },
+    ],
+  },
+  {
+    category: "AI and automation",
+    items: [
+      { name: "Claude Code", icon: BsClaude },
+      { name: "MCP (Figma, Chrome DevTools)", icon: TbPlugConnected },
+      { name: "Figma", icon: SiFigma },
+    ],
+  },
+  {
+    category: "Frameworks and tooling",
+    items: [
+      { name: "Next.js", icon: SiNextdotjs },
+      { name: "Astro", icon: SiAstro },
+      { name: "Vite", icon: TbBrandVite },
+      { name: "Git", icon: FaGit },
+      { name: "GitHub Actions", icon: SiGithubactions },
+      { name: "Bitbucket", icon: SiBitbucket },
+      { name: "Jira", icon: SiJira },
+    ],
+  },
+  {
+    category: "Backend (supporting)",
+    items: [
+      { name: "Node.js", icon: FaNodeJs },
+      { name: "NestJS", icon: SiNestjs },
+      { name: "Express", icon: SiExpress },
+      { name: "MongoDB", icon: SiMongodb },
+      { name: "PostgreSQL (Supabase)", icon: SiPostgresql },
+    ],
+  },
 ];

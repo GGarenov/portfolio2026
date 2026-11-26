@@ -1,6 +1,8 @@
 import React from "react";
 import "./About.css";
+import { FaDownload, FaLocationDot } from "react-icons/fa6";
 import georgiPhoto from "../../assets/images/georgi-photo.jpg";
+import resumePdf from "../../assets/GGarenov_resume.pdf";
 
 function scrollToSection(id) {
   const el = document.getElementById(id);
@@ -15,13 +17,19 @@ export default function About() {
       <section className="hero section">
         <div className="container hero-inner">
           <div className="hero-content">
-            <p className="text-label">What can I do</p>
-            <h1 className="hero-title">Full-stack Developer</h1>
+            <p className="text-label">Hi, I&apos;m Georgi</p>
+            <h1 className="hero-title">Frontend Developer</h1>
             <p className="hero-subtitle">
-              I build fast, scalable web applications and turn Figma designs
-              into pixel-perfect, responsive interfaces. Specializing in React
-              and the MERN stack, I focus on delivering clean, maintainable code
-              that helps businesses launch and grow their products.
+              I build product features in React and TypeScript. At FIRST I turn
+              Figma designs into production sportsbook interfaces, and I build
+              AI agent workflows that cut repetitive frontend work from days to
+              under an hour. In my own projects I go further: state management
+              with Zustand and TanStack Query, tests from unit to end-to-end, CI
+              and monitoring.
+            </p>
+            <p className="hero-location">
+              <FaLocationDot aria-hidden="true" />
+              Sofia, Bulgaria
             </p>
             <div className="hero-actions">
               <button
@@ -31,19 +39,20 @@ export default function About() {
               >
                 View Projects
               </button>
-              <button
+              <a
                 className="btn-secondary"
-                type="button"
-                onClick={() => scrollToSection("contact")}
+                href={resumePdf}
+                download="Georgi_Garenov_CV.pdf"
               >
-                Contact Me
-              </button>
+                <FaDownload aria-hidden="true" className="btn-icon" />
+                Download CV
+              </a>
             </div>
           </div>
 
           <div className="hero-photo-wrapper">
             <div className="hero-photo card-shadow">
-              <img src={georgiPhoto} alt="Georgi portrait" />
+              <img src={georgiPhoto} alt="Georgi Garenov" />
             </div>
           </div>
         </div>
